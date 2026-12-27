@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClaimCraft · Audit</title><style>
+*{box-sizing:border-box}body{margin:0 auto;padding:5vw 4vw;max-width:1180px;
+font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:#1d2733;background:#f7f4ec}
+header{font:bold 13px/1.2 ui-monospace,Consolas,monospace;letter-spacing:2.4px;color:#1d4e89}
+h1{font:normal clamp(30px,5vw,50px) Georgia,serif;margin:18px 0 6px;letter-spacing:-.5px}
+p,small{color:#5d6672}code,pre{font-family:ui-monospace,Consolas,monospace}
+.disclaimer{background:#fff8e6;border-left:4px solid #b7791f;padding:12px 16px;margin:16px 0;color:#5b4a22}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:22px 0}
+.card{background:#fff;border:1px solid #ddd6c8;border-radius:10px;padding:14px 16px}
+.card b{display:block;font:700 28px/1.1 Georgia,serif;margin-bottom:4px}
+.card span{font:600 11px/1.3 ui-monospace,Consolas,monospace;letter-spacing:1.2px;color:#6a7078}
+.card.ERROR b{color:#b23a2a}.card.WARN b{color:#9a6a00}.card.INFO b{color:#2f5d8a}
+section{margin:30px 0}h2{font:normal 24px/1.2 Georgia,serif;margin:0 0 12px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #ddd6c8;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid #ece6d8;text-align:left;vertical-align:top}
+th{background:#eee9dc;font:600 11px/1.3 ui-monospace,Consolas,monospace;
+letter-spacing:1px;text-transform:uppercase;color:#565e68}
+tr:last-child td{border-bottom:none}
+.badge{display:inline-block;padding:2px 7px;border-radius:999px;font:700 11px/1.4 ui-monospace,Consolas,monospace}
+.badge.ERROR{background:#f7dfd9;color:#9c2f20}.badge.WARN{background:#f6ecd0;color:#7c5600}
+.badge.INFO{background:#e1ebf5;color:#275278}
+.buttons{margin:0 0 12px}button{cursor:pointer;border:1px solid #cfc7b5;border-radius:7px;
+margin:0 6px 6px 0;background:#fff;padding:8px 13px;font:600 12px/1 ui-monospace,Consolas,monospace}
+button[aria-pressed=true]{background:#1d4e89;color:#fff;border-color:#1d4e89}
+pre{margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;color:#4c545c}
+.tree{background:#fff;border:1px solid #ddd6c8;border-radius:10px;padding:14px 16px;
+white-space:pre-wrap;font:13px/1.7 ui-monospace,Consolas,monospace;color:#2d3640}
+.loc{font:12px/1.4 ui-monospace,Consolas,monospace;color:#565e68}
+.table-wrap{overflow-x:auto}
+@media(max-width:760px){th,td{padding:8px;font-size:13px}}
+</style><header>◩ &nbsp; CLAIM CRAFT &nbsp; / &nbsp; AUDIT</header>
+<h1>Are the claims formally consistent?</h1>
+<p>Formal audit of <b>8</b> claim(s):
+<b>2</b> independent,
+<b>6</b> dependent,
+<b>2</b> multiple dependent.</p>
+<div class="disclaimer"><b>Formal checks only — not legal advice.</b> A patent attorney
+or patent agent should review the final claims. The rules are heuristics and should be
+checked against the current Chinese Patent Examination Guidelines.
+<br><b>仅作形式检查，不构成法律意见。</b>最终权利要求应由专利代理师/律师审核；
+规则为启发式检查，请以现行《专利审查指南》为准。</div><div class="cards"><div class="card ERROR"><b>2</b><span>ERROR</span></div><div class="card WARN"><b>5</b><span>WARN</span></div><div class="card INFO"><b>0</b><span>INFO</span></div><div class="card"><b>8</b><span>CLAIMS</span></div><div class="card"><b>2</b><span>INDEPENDENT</span></div><div class="card"><b>6</b><span>DEPENDENT</span></div></div><section><h2>Claim map</h2><div class="table-wrap"><table><thead><tr><th>No.</th><th>Type</th><th>References</th><th>其特征在于</th><th>Issues</th><th>Excerpt</th></tr></thead><tbody><tr><td>1</td><td>independent</td><td>—</td><td>yes</td><td>0</td><td>一种用于示例的智能温控装置，其特征在于，包括壳体(1)、温度传感器(2)和控制器(3)，所述温度传感器(2)和所述控制器(3)均设置在所述壳体(1)内。</td></tr><tr><td>2</td><td>dependent</td><td>1</td><td>yes</td><td>1</td><td>根据权利要求1所述的智能温控装置，其特征在于，所述控制器与所述存储器连接。</td></tr><tr><td>3</td><td>dependent</td><td>5</td><td>yes</td><td>1</td><td>根据权利要求5所述的智能温控装置，其特征在于，所述智能温控装置还包括报警器，所述报警器与控制器连接。</td></tr><tr><td>4</td><td>dependent (multiple)</td><td>2, 3</td><td>yes</td><td>0</td><td>根据权利要求2或3所述的智能温控装置，其特征在于，所述控制器还包括计时器。</td></tr><tr><td>5</td><td>dependent (multiple)</td><td>2, 4</td><td>yes</td><td>1</td><td>根据权利要求2或4所述的智能温控装置，其特征在于，所述控制器还包括显示屏。</td></tr><tr><td>6</td><td>dependent</td><td>1</td><td>yes</td><td>2</td><td>根据权利要求1所述的智能温控装置，其特征在于，所述控制器大约每隔5秒采样一次，优选采用低功耗模式。</td></tr><tr><td>7</td><td>independent</td><td>—</td><td>no</td><td>1</td><td>一种用于示例的智能温控方法，包括：获取温度数据；根据所述温度数据调节加热功率。</td></tr><tr><td>8</td><td>dependent</td><td>1</td><td>yes</td><td>1</td><td>根据权利要求1所述的智能温控装置，其特征在于，所述控制器(9)与所述温度传感器连接。</td></tr></tbody></table></div></section><section><h2>Dependency tree</h2><div class="tree">1. (independent)
+  2. (dependent &lt;- [1])
+3. (dependent &lt;- [5])
+    4. (dependent &lt;- [2, 3])
+      5. (dependent &lt;- [2, 4])
+  6. (dependent &lt;- [1])
+7. (independent)
+  8. (dependent &lt;- [1])</div></section><section id="issues"><h2>Issues</h2><div class="buttons"><button class="filter" data-sev="ALL" aria-pressed="true" onclick="filterBy(this)">ALL</button><button class="filter" data-sev="ERROR" aria-pressed="false" onclick="filterBy(this)">ERROR</button><button class="filter" data-sev="WARN" aria-pressed="false" onclick="filterBy(this)">WARN</button><button class="filter" data-sev="INFO" aria-pressed="false" onclick="filterBy(this)">INFO</button></div><div class="table-wrap"><table><thead><tr><th>Severity</th><th>Code</th><th>Claim</th><th>Line</th><th>Finding</th><th>Suggested action</th></tr></thead><tbody><tr data-sev="ERROR"><td><span class="badge ERROR">ERROR</span></td><td><code>FORWARD_REFERENCE</code></td><td>claim 3</td><td>7</td><td>claim 3 references later claim 5</td><td>Dependent claims may only reference earlier claims.</td></tr><tr data-sev="ERROR"><td><span class="badge ERROR">ERROR</span></td><td><code>MULTIPLE_ON_MULTIPLE</code></td><td>claim 5</td><td>9</td><td>multiple dependent claim 5 references multiple dependent claim 4</td><td>A multiple dependent claim may not serve as a basis for another multiple dependent claim; redraft as single dependent claims or an independent claim.</td></tr><tr data-sev="WARN"><td><span class="badge WARN">WARN</span></td><td><code>ANTECEDENT_BASIS</code></td><td>claim 2</td><td>6</td><td>possible missing antecedent basis: &#x27;所述存储器&#x27; is not introduced earlier in claim 2 or its parent claims<pre>其特征在于，所述控制器与所述存储器连接。</pre></td><td>Introduce the term before using 所述/上述, or confirm it is defined in a parent claim.</td></tr><tr data-sev="WARN"><td><span class="badge WARN">WARN</span></td><td><code>PROHIBITED_WORD</code></td><td>claim 6</td><td>10</td><td>possible uncertain/prohibited wording in claim 6: &#x27;大约&#x27;<pre>特征在于，所述控制器大约每隔5秒采样一次，优选采用低功耗</pre></td><td>Claims should avoid vague words such as 大约/左右/最好/优选/例如/等等/必要时; state a definite technical feature or move the detail to the description.</td></tr><tr data-sev="WARN"><td><span class="badge WARN">WARN</span></td><td><code>PROHIBITED_WORD</code></td><td>claim 6</td><td>10</td><td>possible uncertain/prohibited wording in claim 6: &#x27;优选&#x27;<pre>约每隔5秒采样一次，优选采用低功耗模式。</pre></td><td>Claims should avoid vague words such as 大约/左右/最好/优选/例如/等等/必要时; state a definite technical feature or move the detail to the description.</td></tr><tr data-sev="WARN"><td><span class="badge WARN">WARN</span></td><td><code>MISSING_CHARACTERIZED</code></td><td>claim 7</td><td>11</td><td>independent claim 7 has no &#x27;其特征在于&#x27;<pre>一种用于示例的智能温控方法，包括：获取温度数据；根据所述温度数据调节加热功率。</pre></td><td>Independent claims normally include 其特征在于 to define the distinguishing feature.</td></tr><tr data-sev="WARN"><td><span class="badge WARN">WARN</span></td><td><code>REFERENCE_NUMERAL</code></td><td>claim 8</td><td>12</td><td>reference numeral (9) used in claim 8 was not found in the description<pre>根据权利要求1所述的智能温控装置，其特征在于，所述控制器(9)与所述温度传感器连接。</pre></td><td>Add the numeral to the description/drawings or remove it from the claim.</td></tr></tbody></table></div></section><div class="note">This report contains only formal heuristic checks on the
+supplied text. It does not assess novelty, inventive step, clarity of scope, support in
+the description beyond reference numerals, or infringement. Keep reports local.
+<br><br>本报告仅对提供的文本做形式启发式检查，不评价新颖性、创造性、保护范围是否清楚、
+除附图标记外的说明书支持问题或侵权问题。报告请留在本地。</div>
+<script>function filterBy(b){document.querySelectorAll("button.filter").forEach(
+x=>x.setAttribute("aria-pressed", x===b));document.querySelectorAll("#issues tbody tr").forEach(
+r=>{r.hidden = b.dataset.sev!=="ALL" && r.dataset.sev!==b.dataset.sev;});}</script>
+</html>

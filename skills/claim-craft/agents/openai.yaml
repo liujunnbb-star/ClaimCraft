@@ -1,0 +1,4 @@
+interface:
+  display_name: "ClaimCraft"
+  short_description: "Check Chinese patent claims for formal defects"
+  default_prompt: "Use $claim-craft to check my Chinese patent claims for numbering, dependency, antecedent basis, and wording issues."

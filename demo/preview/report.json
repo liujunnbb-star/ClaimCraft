@@ -1,0 +1,175 @@
+{
+  "summary": {
+    "errors": 2,
+    "warnings": 5,
+    "infos": 0,
+    "claims": 8,
+    "independent": 2,
+    "dependent": 6,
+    "multiple_dependent": 2,
+    "max_depth": 3,
+    "description_used": true
+  },
+  "claims": [
+    {
+      "number": 1,
+      "line": 5,
+      "end_line": 5,
+      "text": "一种用于示例的智能温控装置，其特征在于，包括壳体(1)、温度传感器(2)和控制器(3)，所述温度传感器(2)和所述控制器(3)均设置在所述壳体(1)内。",
+      "independent": true,
+      "references": [],
+      "multiple_dependent": false,
+      "characterized": true
+    },
+    {
+      "number": 2,
+      "line": 6,
+      "end_line": 6,
+      "text": "根据权利要求1所述的智能温控装置，其特征在于，所述控制器与所述存储器连接。",
+      "independent": false,
+      "references": [
+        1
+      ],
+      "multiple_dependent": false,
+      "characterized": true
+    },
+    {
+      "number": 3,
+      "line": 7,
+      "end_line": 7,
+      "text": "根据权利要求5所述的智能温控装置，其特征在于，所述智能温控装置还包括报警器，所述报警器与控制器连接。",
+      "independent": false,
+      "references": [
+        5
+      ],
+      "multiple_dependent": false,
+      "characterized": true
+    },
+    {
+      "number": 4,
+      "line": 8,
+      "end_line": 8,
+      "text": "根据权利要求2或3所述的智能温控装置，其特征在于，所述控制器还包括计时器。",
+      "independent": false,
+      "references": [
+        2,
+        3
+      ],
+      "multiple_dependent": true,
+      "characterized": true
+    },
+    {
+      "number": 5,
+      "line": 9,
+      "end_line": 9,
+      "text": "根据权利要求2或4所述的智能温控装置，其特征在于，所述控制器还包括显示屏。",
+      "independent": false,
+      "references": [
+        2,
+        4
+      ],
+      "multiple_dependent": true,
+      "characterized": true
+    },
+    {
+      "number": 6,
+      "line": 10,
+      "end_line": 10,
+      "text": "根据权利要求1所述的智能温控装置，其特征在于，所述控制器大约每隔5秒采样一次，优选采用低功耗模式。",
+      "independent": false,
+      "references": [
+        1
+      ],
+      "multiple_dependent": false,
+      "characterized": true
+    },
+    {
+      "number": 7,
+      "line": 11,
+      "end_line": 11,
+      "text": "一种用于示例的智能温控方法，包括：获取温度数据；根据所述温度数据调节加热功率。",
+      "independent": true,
+      "references": [],
+      "multiple_dependent": false,
+      "characterized": false
+    },
+    {
+      "number": 8,
+      "line": 12,
+      "end_line": 12,
+      "text": "根据权利要求1所述的智能温控装置，其特征在于，所述控制器(9)与所述温度传感器连接。",
+      "independent": false,
+      "references": [
+        1
+      ],
+      "multiple_dependent": false,
+      "characterized": true
+    }
+  ],
+  "issues": [
+    {
+      "severity": "ERROR",
+      "code": "FORWARD_REFERENCE",
+      "claim": 3,
+      "line": 7,
+      "message": "claim 3 references later claim 5",
+      "context": "",
+      "hint": "Dependent claims may only reference earlier claims."
+    },
+    {
+      "severity": "ERROR",
+      "code": "MULTIPLE_ON_MULTIPLE",
+      "claim": 5,
+      "line": 9,
+      "message": "multiple dependent claim 5 references multiple dependent claim 4",
+      "context": "",
+      "hint": "A multiple dependent claim may not serve as a basis for another multiple dependent claim; redraft as single dependent claims or an independent claim."
+    },
+    {
+      "severity": "WARN",
+      "code": "ANTECEDENT_BASIS",
+      "claim": 2,
+      "line": 6,
+      "message": "possible missing antecedent basis: '所述存储器' is not introduced earlier in claim 2 or its parent claims",
+      "context": "其特征在于，所述控制器与所述存储器连接。",
+      "hint": "Introduce the term before using 所述/上述, or confirm it is defined in a parent claim."
+    },
+    {
+      "severity": "WARN",
+      "code": "PROHIBITED_WORD",
+      "claim": 6,
+      "line": 10,
+      "message": "possible uncertain/prohibited wording in claim 6: '大约'",
+      "context": "特征在于，所述控制器大约每隔5秒采样一次，优选采用低功耗",
+      "hint": "Claims should avoid vague words such as 大约/左右/最好/优选/例如/等等/必要时; state a definite technical feature or move the detail to the description."
+    },
+    {
+      "severity": "WARN",
+      "code": "PROHIBITED_WORD",
+      "claim": 6,
+      "line": 10,
+      "message": "possible uncertain/prohibited wording in claim 6: '优选'",
+      "context": "约每隔5秒采样一次，优选采用低功耗模式。",
+      "hint": "Claims should avoid vague words such as 大约/左右/最好/优选/例如/等等/必要时; state a definite technical feature or move the detail to the description."
+    },
+    {
+      "severity": "WARN",
+      "code": "MISSING_CHARACTERIZED",
+      "claim": 7,
+      "line": 11,
+      "message": "independent claim 7 has no '其特征在于'",
+      "context": "一种用于示例的智能温控方法，包括：获取温度数据；根据所述温度数据调节加热功率。",
+      "hint": "Independent claims normally include 其特征在于 to define the distinguishing feature."
+    },
+    {
+      "severity": "WARN",
+      "code": "REFERENCE_NUMERAL",
+      "claim": 8,
+      "line": 12,
+      "message": "reference numeral (9) used in claim 8 was not found in the description",
+      "context": "根据权利要求1所述的智能温控装置，其特征在于，所述控制器(9)与所述温度传感器连接。",
+      "hint": "Add the numeral to the description/drawings or remove it from the claim."
+    }
+  ],
+  "tree": "1. (independent)\n  2. (dependent <- [1])\n3. (dependent <- [5])\n    4. (dependent <- [2, 3])\n      5. (dependent <- [2, 4])\n  6. (dependent <- [1])\n7. (independent)\n  8. (dependent <- [1])"
+}
